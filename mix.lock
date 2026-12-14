@@ -1,0 +1,13 @@
+%{
+  "atomvm_packbeam": {:hex, :atomvm_packbeam, "0.8.3", "c0f8a04ce3a9f66cf2987cb99d7d771b71c2742faf55e012b4b72c1668c6c68d", [:rebar3], [], "hexpm", "b6ea180c5070b65a4d08706bbf22ba9c7ffdf9c083c2f61771eea3d2b6560a18"},
+  "exatomvm": {:git, "https://github.com/atomvm/ExAtomVM/", "14c293b4d9ed2b31c252d6bdd5e94bb1b08b61fe", []},
+  "expo": {:hex, :expo, "1.1.1", "4202e1d2ca6e2b3b63e02f69cfe0a404f77702b041d02b58597c00992b601db5", [:mix], [], "hexpm", "5fb308b9cb359ae200b7e23d37c76978673aa1b06e2b3075d814ce12c5811640"},
+  "gettext": {:git, "https://github.com/bright-org/gettext.git", "17209d126b807cdc94002f6ecf9044ebb73daa78", [branch: "main"]},
+  "jason": {:hex, :jason, "1.4.5", "2e3a008590b0b8d7388c20293e9dcc9cf3e5d642fd2a114e4cbbb52e595d940a", [:mix], [{:decimal, "~> 1.0 or ~> 2.0 or ~> 3.0", [hex: :decimal, repo: "hexpm", optional: true]}], "hexpm", "b0c823996102bcd0239b3c2444eb00409b72f6a140c1950bc8b457d836b30684"},
+  "mime": {:hex, :mime, "2.0.7", "b8d739037be7cd402aee1ba0306edfdef982687ee7e9859bee6198c1e7e2f128", [:mix], [], "hexpm", "6171188e399ee16023ffc5b76ce445eb6d9672e2e241d2df6050f3c771e80ccd"},
+  "phoenix_html": {:git, "https://github.com/bright-org/micro_phoenix_html.git", "b912f71708ffb45c31aa1155a75c7ddc6feb4a80", [branch: "main"]},
+  "plug": {:hex, :plug, "1.20.6", "160b8ba7c925766937197b6b759c1f390ed9470276c6ff42fcfe7ef1d20343d8", [:mix], [{:mime, "~> 1.0 or ~> 2.0", [hex: :mime, repo: "hexpm", optional: false]}, {:plug_crypto, "~> 1.1.1 or ~> 1.2 or ~> 2.0", [hex: :plug_crypto, repo: "hexpm", optional: false]}, {:telemetry, "~> 0.4.3 or ~> 1.0", [hex: :telemetry, repo: "hexpm", optional: false]}], "hexpm", "180b1424d7e99a797c5d58e9c4b9a617da230ffb9ff39947f7d988e91e9903ce"},
+  "plug_crypto": {:hex, :plug_crypto, "2.2.1", "bd1d0358a2e2f5ffb818217e64c394f9d24ed191d862b7fa1bcce264ace2b8ea", [:mix], [], "hexpm", "4417ccbd8f85e627321cd07d2ab9c4b621f1fd883b9905af241f9b4b780b94b6"},
+  "telemetry": {:hex, :telemetry, "1.4.3", "d0333fa869361e6833d6ff8e806ff4d8553fe1332fcce0af86c7381951a1dc2f", [:rebar3], [], "hexpm", "17a63581cf2e832a238287f5fe6811e8ca1f333249f1376ad653164a3c4770d4"},
+  "uf2tool": {:hex, :uf2tool, "1.1.0", "7091931234ca5a256b66ea691983867d51229798622d083f85c1ad779798a734", [:rebar3], [], "hexpm", "1a7e5ca7ef3d19c7a0b0acf3db804b3188e0980884acffa13fd57d733507b73d"},
+}
