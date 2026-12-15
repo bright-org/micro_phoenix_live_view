@@ -1,14 +1,12 @@
 # micro_phoenix_live_view
 
-A minimal Phoenix LiveView implementation that runs on
-[AtomVM](https://github.com/atomvm/AtomVM) — think of it as the **AtomVM
-edition of [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view)**:
-LiveView application code written for stock Phoenix runs on AtomVM without
-changes.
+A minimal Elixir implementation of Phoenix LiveView that runs on
+[AtomVM](https://github.com/atomvm/AtomVM).
 
-It is not a git fork — no upstream code is copied. Module names, the file
-layout under `lib/phoenix_live_view/` and the wire protocol follow upstream,
+It is not a fork — no upstream code is copied. Module names, the
+`lib/phoenix_live_view/` layout and the wire protocol follow upstream
+[`phoenix_live_view`](https://github.com/phoenixframework/phoenix_live_view),
 and the internals are a minimal reimplementation for AtomVM.
 
 Used together with [`micro_phoenix`](https://github.com/bright-org/micro_phoenix).
-See `phoenix_micro_example` for the sample app and setup.
+See `test/atomvm/` in this repo for minimal usage examples.
